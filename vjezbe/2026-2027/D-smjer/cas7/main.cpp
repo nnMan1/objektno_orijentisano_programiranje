@@ -69,14 +69,18 @@ int main() {
     tijela.push_back(&v1);
 
     for(auto t: tijela) {
-        t->pisi(); cout << endl;
+        Sfera* s = dynamic_cast<Sfera*>(t);
+        if(s) {
+            s->pisi(); cout << endl;
+        }
     }
 
-    Sfera* ptrs1 = dynamic_cast<Sfera*>(t1);
-    if(ptrs1) 
-        cout << "t1 je sfera";
-    else 
-        cout << "t1 nije sfera";
+    // https://cms-server.taile7abb0.ts.net/
+    // Sfera* ptrs1 = dynamic_cast<Sfera*>(t1);
+    // if(ptrs1) 
+    //     cout << "t1 je sfera";
+    // else 
+    //     cout << "t1 nije sfera";
 
     return 0;
 }
